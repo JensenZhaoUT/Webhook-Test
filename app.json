@@ -1,1 +1,5 @@
-# Webhook-Test
+{
+  "displayName": "Customer Support Assistant",
+  "description": "Enterprise customer support agent with automated intent classification, knowledge retrieval, and tool orchestration.",
+  "rootAgent": "support_root_agent"
+}
